@@ -1,0 +1,11 @@
+node_modules/
+.env
+database.db
+*.sqlite
+*.sqlite3
+data/team.json
+reports/
+playwright/.cache/
+playwright/.auth/
+test-results/
+playwright-report/

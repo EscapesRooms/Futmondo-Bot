@@ -1,0 +1,13 @@
+{
+  "name": "futmondo-bot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node --use-system-ca --env-file=.env bot.js",
+    "preview": "node --use-system-ca --env-file=.env preview.js",
+    "test": "node --test",
+    "check": "node --check bot.js && node --check telegram.js && node --check futbolfantasy.js && node --check report.js && node --check preview.js",
+    "schedule:install": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\\install-schedule.ps1"
+  }
+}
