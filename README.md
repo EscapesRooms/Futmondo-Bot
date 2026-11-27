@@ -50,4 +50,22 @@ npm.cmd run schedule:install
 
 La tarea se ejecuta a las 08:00 cuando tu sesión de Windows está iniciada; el equipo debe estar encendido. Para enviar informes, configura `TELEGRAM_BOT_TOKEN` y `TELEGRAM_CHAT_ID` en `.env`. Node usa el almacén de certificados de Windows (`--use-system-ca`).
 
+## Probabilidades de titularidad los viernes
+
+La instalación de tareas también programa un informe de FútbolFantasy para los viernes a las 19:30 y 20:15. Consulta las alineaciones probables públicas y envía a Telegram los porcentajes disponibles para los jugadores de `data/team.json`. Son estimaciones de salir de inicio, no garantías de jugar minutos; si la fuente no publica un dato para alguien, el informe lo indica.
+
+Para revisar el informe sin enviarlo:
+
+```powershell
+npm.cmd run preview:probabilities
+```
+
+Para enviarlo manualmente:
+
+```powershell
+npm.cmd run probabilities
+```
+
+La tarea requiere que Windows esté encendido y la sesión iniciada. Si la instalas antes de las 19:30 de un viernes, la primera ejecución puede ocurrir ese mismo día.
+
 El proyecto utiliza `fetch` integrado en Node.js y no requiere dependencias externas.
